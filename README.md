@@ -2,6 +2,10 @@
 
 An MCP (Model Context Protocol) server for [Capacities](https://capacities.io), providing seamless integration with your knowledge management system.
 
+<a href="https://glama.ai/mcp/servers/@jem-computer/capacities-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jem-computer/capacities-mcp/badge" alt="Capacities Server MCP server" />
+</a>
+
 ## Features
 
 This MCP server provides access to all current Capacities API endpoints:
