@@ -1,8 +1,0 @@
-{
-	"extends": "@tsconfig/node22/tsconfig.json",
-	"compilerOptions": {
-		"outDir": "dist"
-	},
-	"include": ["src"],
-	"exclude": ["**/*.test.ts", "**/*.test.js"]
-}
